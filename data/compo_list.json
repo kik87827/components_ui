@@ -1,0 +1,10 @@
+{
+    "컴포넌트명" : [
+        {
+            "menuName": "컴포넌트명",
+            "menuLink": "./components/test.html",
+            "current": "진행중",
+            "note": ""
+        }
+    ]
+}
