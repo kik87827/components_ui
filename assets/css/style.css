@@ -13,4 +13,10 @@
 .tooltip_pointer{}
 .tooltip_pointer:after{}
 .tooltip_inner{}
+.tooltip_close{}
+.tooltip_close:before{}
+.tooltip_close:after{}
+.tooltip_container.pos2{}
+.tooltip_container.pos2 .tooltip_pointer{}
+.tooltip_container.pos2 .tooltip_pointer:after{}
 /* ===== // tooltip ===== */
