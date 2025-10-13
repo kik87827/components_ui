@@ -7,16 +7,13 @@
 /* ===== // element ===== */
 
 /* ===== tooltip ===== */
-.tooltip_container{}
-.tooltip_target{}
-.tooltip_layer{}
-.tooltip_pointer{}
-.tooltip_pointer:after{}
+.tooltip_container{position:relative; display:inline-block;}
+.tooltip_target{display:inline-block;}
+.tooltip_layer{position:absolute;top:calc(100% + 20px);border:1px solid #000;}
+.tooltip_pointer{display:block;position:absolute;top:0;left:0;transform:translate(0,-100%);width:20px;height:20px; position:relative; overflow:hidden;}
+.tooltip_pointer:after{display:block;content:'';width:100%;height:100%; border:0.5px solid #000; background:#fff; box-sizing:border-box; transform:rotate(45deg); position:absolute;top:13px;left:0;}
 .tooltip_inner{}
 .tooltip_close{}
 .tooltip_close:before{}
 .tooltip_close:after{}
-.tooltip_container.pos2{}
-.tooltip_container.pos2 .tooltip_pointer{}
-.tooltip_container.pos2 .tooltip_pointer:after{}
 /* ===== // tooltip ===== */
