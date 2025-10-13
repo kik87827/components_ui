@@ -1,0 +1,16 @@
+/* ===== element ===== */
+.btn_ico_element{border:1px solid #000; border-radius:100%; width:15px; height:15px; display:inline-flex; justify-content: center; align-items: center;}
+.btn_ico_element .text_node{}
+.btn_ico_element.shape_qus{}
+.btn_ico_element.shape_qus .text_node{}
+.btn_inline{}
+/* ===== // element ===== */
+
+/* ===== tooltip ===== */
+.tooltip_container{}
+.tooltip_target{}
+.tooltip_layer{}
+.tooltip_pointer{}
+.tooltip_pointer:after{}
+.tooltip_inner{}
+/* ===== // tooltip ===== */

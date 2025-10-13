@@ -1,8 +1,8 @@
 {
     "컴포넌트명" : [
         {
-            "menuName": "컴포넌트명",
-            "menuLink": "./components/test.html",
+            "menuName": "Tooltip",
+            "menuLink": "./components/tooltip.html",
             "current": "진행중",
             "note": ""
         }
